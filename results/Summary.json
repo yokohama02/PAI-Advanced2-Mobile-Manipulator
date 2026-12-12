@@ -1,0 +1,51 @@
+{
+  "model_sha256": "64a1d4167519f8abcae580047da8e0b6c7e5077dcdf6e04798567f30875503d2",
+  "normal_cases_passed": 30,
+  "normal_cases_total": 30,
+  "controlled_fault_cases_passed": 7,
+  "controlled_fault_cases_total": 7,
+  "heldout_correct": 576,
+  "heldout_count": 576,
+  "video_cases": [
+    {
+      "case_id": "cube_01",
+      "shape": "cube",
+      "initial_confidence": 0.9953966277218347,
+      "minimum_live_confidence": 0.9916891155374931,
+      "live_inference_count": 66,
+      "approach_m": 0.22606517990254119,
+      "lift_m": 0.06299051281508572,
+      "transport_m": 1.1180854637705446,
+      "placement_xy_error_m": 0.002234698611470823,
+      "status": "PASS"
+    },
+    {
+      "case_id": "cylinder_01",
+      "shape": "cylinder",
+      "initial_confidence": 0.9937268721461674,
+      "minimum_live_confidence": 0.9873139405974658,
+      "live_inference_count": 66,
+      "approach_m": 0.22658151069825966,
+      "lift_m": 0.06754428644120014,
+      "transport_m": 1.1186196560436523,
+      "placement_xy_error_m": 0.002197362559529041,
+      "status": "PASS"
+    },
+    {
+      "case_id": "sphere_01",
+      "shape": "sphere",
+      "initial_confidence": 0.9948627168194395,
+      "minimum_live_confidence": 0.9808529409508818,
+      "live_inference_count": 66,
+      "approach_m": 0.22661326535642923,
+      "lift_m": 0.06717278250525471,
+      "transport_m": 1.1186216929057269,
+      "placement_xy_error_m": 0.0009753415386460914,
+      "status": "PASS"
+    }
+  ],
+  "enhanced_video_sha256": "047665f55fa28cedf550d39a56e7eacf8575798918672ce5798e76cd9b540a25",
+  "simulation_only": true,
+  "publication": "NOT_PERFORMED",
+  "standalone_replay": "NOT_ESTABLISHED"
+}
